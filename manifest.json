@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "SOS",
   "version": "1.0.0",
-  "description": "Local injector for SIS Dashboard",
+  "description": "Local student portal tools and a fictional 2026 eFundi study scenario",
 
   "icons": {
     "16": "assets/icon16.png",
@@ -12,17 +12,8 @@
 
   "content_scripts": [
     {
-      "matches": ["https://efundi.nwu.ac.za/portal/site/*"],
-      "js": [
-        "sites/efundi/gradebook/init.js",
-        "sites/efundi/gradebook/main.js",
-        "sites/efundi/gradebook/main_unfiltered.js"
-      ]
-    },
-    {
-      "matches": ["https://efundi.nwu.ac.za/portal/*"],
-      "js": ["sites/efundi/efundi.js"],
-      "run_at": "document_start"
+      "matches": ["https://efundi.nwu.ac.za/portal", "https://efundi.nwu.ac.za/portal/*"],
+      "js": ["sites/efundi/simulation-2026.js"]
     },
     {
       "matches": [
